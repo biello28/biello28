@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Gabriel de Oliveira Lopes — Desenvolvedor Full-Stack, Front-End e UX" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,27&height=170&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Front-End%20e%20UX&descAlignY=58&descSize=15" width="100%" />
+<img alt="Gabriel de Oliveira Lopes — Desenvolvedor Full-Stack, Front-End e UX" src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=170&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Front-End%20e%20UX&descAlignY=58&descSize=15" width="100%" />
 
 </div>
 
@@ -20,6 +20,6 @@ Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é
 [![Figma](https://img.shields.io/badge/Figma-5B21B6?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
 
-<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=27,20,12&height=70&section=footer" width="100%" />
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=5B21B6&height=70&section=footer" width="100%" />
 
 </div>
