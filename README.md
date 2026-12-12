@@ -1,37 +1,26 @@
 <div align="center">
 
-# Gabriel de Oliveira Lopes
+### 💜 Gabriel de Oliveira Lopes
 
-**Desenvolvedor Full-Stack · Front-End & UX**
-
-São Paulo, Brasil
+*Desenvolvedor Full-Stack, com foco em Front-End e UX*
 
 </div>
 
----
+Sou desenvolvedor há mais de 2 anos, trabalhando principalmente com Angular e TypeScript no front-end e APIs REST em Java no back-end. Gosto de interfaces rápidas, bem desenhadas e que fazem sentido para quem usa — e de entender como as coisas funcionam por baixo.
 
-Desenvolvedor com mais de 2 anos de experiência, especializado em Front-End com Angular e TypeScript e integração com APIs REST em Java. Gosto de interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
-
-Cada repositório aqui é um site ou funcionalidade diferente — construído para estudar, praticar e mostrar o processo.
+Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pratico e deixo o processo à mostra.
 
 <div align="center">
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+[![Angular](https://img.shields.io/badge/Angular-7C3AED?style=flat-square&logo=angular&logoColor=white)](https://angular.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6D28D9?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&logo=javascript&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![Java](https://img.shields.io/badge/Java-5B21B6?style=flat-square&logo=openjdk&logoColor=white)](https://dev.java)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-7C3AED?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![MongoDB](https://img.shields.io/badge/MongoDB-6D28D9?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8B5CF6?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![Figma](https://img.shields.io/badge/Figma-5B21B6?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com)
 
-</div>
-
----
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielluna.gl2805@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
 
 </div>
