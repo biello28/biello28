@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Gabriel de Oliveira Lopes" src="https://raw.githubusercontent.com/biello28/biello28/main/assets/banner.svg" width="100%" />
+<img alt="Gabriel de Oliveira Lopes" src="https://raw.githubusercontent.com/biello28/biello28/main/assets/banner.svg?v=3" width="100%" />
 
 
 ### Sobre mim
