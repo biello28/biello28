@@ -18,7 +18,11 @@ Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é
 [![MongoDB](https://img.shields.io/badge/MongoDB-6D28D9?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8B5CF6?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Figma](https://img.shields.io/badge/Figma-5B21B6?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com)
+
+#### 📫 Contato
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
+[![Gmail](https://img.shields.io/badge/Gmail-5B21B6?style=flat-square&logo=gmail&logoColor=white)](mailto:gabrielluna.gl2805@gmail.com)
 
 <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=5B21B6&height=70&section=footer" width="100%" />
 
