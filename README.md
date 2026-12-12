@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Gabriel de Oliveira Lopes" src="https://raw.githubusercontent.com/biello28/biello28/main/assets/banner-novo.svg" width="100%" />
+<img alt="Gabriel de Oliveira Lopes" src="https://raw.githubusercontent.com/biello28/biello28/main/assets/banner-novo2.svg" width="100%" />
 
 
 ### Sobre mim
@@ -30,6 +30,6 @@ Cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pr
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6D28D9?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5511974055351)
 [![Gmail](https://img.shields.io/badge/Gmail-5B21B6?style=flat-square&logo=gmail&logoColor=white)](mailto:gabrielluna.gl2805@gmail.com)
 
-<img alt="" src="https://raw.githubusercontent.com/biello28/biello28/main/assets/footer-final.svg" width="100%" />
+<img alt="" src="https://raw.githubusercontent.com/biello28/biello28/main/assets/footer-novo.svg" width="100%" />
 
 </div>
