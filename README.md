@@ -1,12 +1,18 @@
 <div align="center">
 
-<img alt="Gabriel de Oliveira Lopes — Desenvolvedor Full-Stack, Front-End e UX" src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=170&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Front-End%20e%20UX&descAlignY=58&descSize=15" width="100%" />
+<img alt="Gabriel de Oliveira Lopes" src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=170&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=34&fontColor=ffffff&fontFamily=Poppins&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Front-End%20e%20UX&descAlignY=58&descSize=15" width="100%" />
+
+<img alt="Front-End · UX Design · APIs REST" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=Front-End+com+Angular+e+TypeScript;Design+de+interfaces+e+UX;APIs+REST+em+Java" />
 
 </div>
 
-Sou desenvolvedor e designer. Trabalho principalmente com Angular e TypeScript no front-end e APIs REST em Java no back-end — e levo o design a sério em cada tela: interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
+### Sobre mim
 
-Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pratico e deixo o processo à mostra.
+Sou desenvolvedor e designer. Trabalho principalmente com **Angular** e **TypeScript** no front-end e **APIs REST em Java** no back-end — e levo o design a sério em cada tela: interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
+
+### O que você encontra aqui
+
+Cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pratico e deixo o processo à mostra.
 
 <div align="center">
 
