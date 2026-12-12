@@ -1,8 +1,7 @@
 <div align="center">
 
-<img alt="Gabriel de Oliveira Lopes" src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=170&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=34&fontColor=ffffff&fontFamily=Playfair%20Display&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Front-End%20e%20UX&descAlignY=58&descSize=15" width="100%" />
+<img alt="Gabriel de Oliveira Lopes" src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=170&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=44&fontColor=ffffff&fontFamily=Great%20Vibes&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%7C%20Front-End%20e%20UX&descAlignY=58&descSize=15" width="100%" />
 
-<img alt="Front-End · UX Design · APIs REST" src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=22&duration=2600&pause=350&color=A78BFA&center=true&vCenter=true&width=520&lines=Front-End+com+Angular+e+TypeScript;Design+de+interfaces+e+UX;APIs+REST+em+Java" />
 
 ### Sobre mim
 
