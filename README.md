@@ -19,7 +19,7 @@ Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8B5CF6?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Figma](https://img.shields.io/badge/Figma-5B21B6?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com)
 
-#### 📫 Contato
+#### <img src="https://cdn.simpleicons.org/linkedin/7C3AED" width="18" height="18" /> Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6D28D9?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5511974055351)
