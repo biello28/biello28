@@ -1,12 +1,10 @@
 <div align="center">
 
-### 💜 Gabriel de Oliveira Lopes
-
-*Desenvolvedor Full-Stack, com foco em Front-End e UX*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7C3AED,100:A78BFA&height=180&section=header&text=Gabriel%20de%20Oliveira%20Lopes&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20%C2%B7%20Front-End%20%26%20UX&descAlignY=58&descSize=16" width="100%" />
 
 </div>
 
-Sou desenvolvedor há mais de 2 anos, trabalhando principalmente com Angular e TypeScript no front-end e APIs REST em Java no back-end. Gosto de interfaces rápidas, bem desenhadas e que fazem sentido para quem usa — e de entender como as coisas funcionam por baixo.
+Sou desenvolvedor e designer há mais de 2 anos. Trabalho principalmente com Angular e TypeScript no front-end e APIs REST em Java no back-end — e levo o design a sério em cada tela: interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
 
 Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pratico e deixo o processo à mostra.
 
@@ -22,5 +20,7 @@ Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é
 [![Figma](https://img.shields.io/badge/Figma-5B21B6?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:7C3AED,100:4C1D95&height=90&section=footer" width="100%" />
 
 </div>
