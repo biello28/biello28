@@ -22,6 +22,7 @@ Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é
 #### 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-de-oliveira-lopes-273933389)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-6D28D9?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5511974055351)
 [![Gmail](https://img.shields.io/badge/Gmail-5B21B6?style=flat-square&logo=gmail&logoColor=white)](mailto:gabrielluna.gl2805@gmail.com)
 
 <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=5B21B6&height=70&section=footer" width="100%" />
