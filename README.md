@@ -4,7 +4,7 @@
 
 </div>
 
-Sou desenvolvedor e designer há mais de 2 anos. Trabalho principalmente com Angular e TypeScript no front-end e APIs REST em Java no back-end — e levo o design a sério em cada tela: interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
+Sou desenvolvedor e designer. Trabalho principalmente com Angular e TypeScript no front-end e APIs REST em Java no back-end — e levo o design a sério em cada tela: interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
 
 Aqui no GitHub, cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pratico e deixo o processo à mostra.
 
