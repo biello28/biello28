@@ -5,11 +5,11 @@
 
 ### Sobre mim
 
-Sou desenvolvedor e designer. Trabalho principalmente com **Angular** e **TypeScript** no front-end e **APIs REST em Java** no back-end — e levo o design a sério em cada tela: interfaces rápidas, bem desenhadas e que fazem sentido para quem usa.
+Oi! Sou o Gabriel, de São Paulo. Sou desenvolvedor full-stack, com foco em front-end e UX. Programo desde o ensino médio técnico, onde me formei em Análise e Desenvolvimento de Sistemas, e sigo construindo por conta própria desde então. No dia a dia trabalho com **Angular** e **TypeScript** no front-end e **APIs REST em Java** no back-end. Também gosto bastante de design, então presto atenção em como a interface fica para quem usa, não só em fazer funcionar.
 
 ### O que você encontra aqui
 
-Cada repositório é um site ou uma funcionalidade diferente: é onde estudo, pratico e deixo o processo à mostra.
+Aqui cada repositório é um site ou uma funcionalidade diferente. É o meu jeito de estudar: construindo. Conforme vou terminando, os projetos ficam aqui para quem quiser ver como eu trabalho.
 
 <div align="center">
 
